@@ -143,20 +143,15 @@ An IoT-based system concept for monitoring soil moisture, temperature and humidi
 </p>
 
 ---
-
-## 📈 Coding Statistics
-
-🧩 LeetCode Statistics
+## 🧩 LeetCode Statistics
 
 <p align="center">
   <a href="YOUR_LEETCODE_URL">
     <img src="https://leetcard.jacoblin.cool/RATHIKASRI_S_K_?theme=dark&font=baloo&ext=heatmap" width="50%" />
   </a>
-</p>---
+</p>
 
-## 📈 GitHub Contribution Graph
-
-📈 GitHub Contribution Activity
+## 📈 GitHub Contribution Activity
 
 <p align="center">
   <img
@@ -165,7 +160,7 @@ An IoT-based system concept for monitoring soil moisture, temperature and humidi
     alt="GitHub Contribution Summary"
   />
 </p>
----
+
 
 <p align="center">
   <i>"Learn continuously. Build meaningfully. Grow consistently."</i>
