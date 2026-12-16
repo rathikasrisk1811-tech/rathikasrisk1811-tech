@@ -144,27 +144,30 @@ An IoT-based system concept for monitoring soil moisture, temperature and humidi
 
 ---
 
-## 📈 GitHub Statistics
+## 📈 Coding Statistics
+
+🧩 LeetCode Statistics
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=rathikasrisk1811-tech&show_icons=true&hide=issues&theme=dark&title_color=38BDF8&icon_color=06B6D4&text_color=ffffff&bg_color=0d1117&hide_border=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rathikasrisk1811-tech&layout=compact&theme=dark&title_color=38BDF8&text_color=ffffff&bg_color=0d1117&hide_border=true" />
-</p>
+  <a href="YOUR_LEETCODE_URL">
+    <img src="https://leetcard.jacoblin.cool/RATHIKASRI_S_K_?theme=dark&font=baloo&ext=heatmap" width="50%" />
+  </a>
+</p>---
+
+## 📈 GitHub Contribution Graph
+
+📈 GitHub Contribution Activity
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=rathikasrisk1811-tech&theme=dark&hide_border=true&background=0D1117&ring=06B6D4&fire=38BDF8&currStreakLabel=38BDF8" />
+  <img
+    src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=rathikasrisk1811-tech&theme=github_dark"
+    width="100%"
+    alt="GitHub Contribution Summary"
+  />
 </p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=rathikasrisk1811-tech&bg_color=0d1117&color=ffffff&line=06B6D4&point=38BDF8&area=true&hide_border=true" width="100%" />
-</p>
-
 ---
 
 <p align="center">
   <i>"Learn continuously. Build meaningfully. Grow consistently."</i>
 </p>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=rathikasrisk1811-tech&label=PROFILE+VIEWS&color=06B6D4&style=flat-square" />
-</p>
