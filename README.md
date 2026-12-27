@@ -151,17 +151,6 @@ An IoT-based system concept for monitoring soil moisture, temperature and humidi
   </a>
 </p>
 
-## 📈 GitHub Contribution Activity
-
-<p align="center">
-  <img
-    src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=rathikasrisk1811-tech&theme=github_dark"
-    width="100%"
-    alt="GitHub Contribution Summary"
-  />
-</p>
-
-
 <p align="center">
   <i>"Learn continuously. Build meaningfully. Grow consistently."</i>
 </p>
