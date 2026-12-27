@@ -147,7 +147,7 @@ An IoT-based system concept for monitoring soil moisture, temperature and humidi
 
 <p align="center">
   <a href="https://leetcode.com/u/RATHIKASRI_S_K_/">
-    <img src="https://leetcard.jacoblin.cool/RATHIKASRI_S_K_?theme=dark&font=baloo&ext=heatmap" width="50%" />
+    <img src="https://leetcard.jacoblin.cool/RATHIKASRI_S_K_?theme=dark&font=baloo" width="60%" />
   </a>
 </p>
 
